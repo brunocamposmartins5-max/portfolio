@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfólio de Bruno Campos Martins — Desenvolvedor Python & Analista em Formação. Projetos de ERP, Dashboard e IA.">
+    <title>Bruno Martins | Dev Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- ========== NAV ========== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                <span class="logo-bracket">&lt;</span>BM<span class="logo-bracket">/&gt;</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#sobre" class="nav-link">Sobre</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projetos" class="nav-link">Projetos</a></li>
+                <li><a href="#formacao" class="nav-link">Formação</a></li>
+                <li><a href="#contato" class="nav-link">Contato</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ========== HERO ========== -->
+    <section class="hero" id="home">
+        <div class="hero-bg-grid"></div>
+        <div class="hero-content">
+            <div class="hero-tag">
+                <span class="tag-dot"></span>
+                Disponível para oportunidades
+            </div>
+            <h1 class="hero-title">
+                Olá, sou <span class="highlight">Bruno Martins</span>
+            </h1>
+            <div class="hero-subtitle-wrapper">
+                <span class="hero-static">Desenvolvedor </span>
+                <span class="hero-typing" id="typingText"></span>
+                <span class="cursor">|</span>
+            </div>
+            <p class="hero-desc">
+                Estudante de <strong>Análise e Desenvolvimento de Software</strong> na Faculdade Impacta.<br>
+                Construo soluções reais com Python, Flask, Streamlit e IA — do zero ao deploy.
+            </p>
+            <div class="hero-ctas">
+                <a href="#projetos" class="btn btn-primary">
+                    <i class="fas fa-rocket"></i> Ver Projetos
+                </a>
+                <a href="#contato" class="btn btn-outline">
+                    <i class="fas fa-paper-plane"></i> Contato
+                </a>
+            </div>
+            <div class="hero-socials">
+                <a href="https://github.com/brunocamposmartins5-max" target="_blank" class="social-link" aria-label="GitHub">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/bruno-campos-martins-9325b9381" target="_blank" class="social-link" aria-label="LinkedIn">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+                <a href="mailto:bruno.5.5@hotmail.com" class="social-link" aria-label="Email">
+                    <i class="fas fa-envelope"></i>
+                </a>
+            </div>
+        </div>
+        <div class="hero-code-block">
+            <div class="code-window">
+                <div class="code-window-bar">
+                    <span class="dot red"></span>
+                    <span class="dot yellow"></span>
+                    <span class="dot green"></span>
+                    <span class="code-filename">dev.py</span>
+                </div>
+                <pre class="code-body"><code><span class="kw">class</span> <span class="cls">BrunoMartins</span>:
+    nome  <span class="op">=</span> <span class="str">"Bruno Campos Martins"</span>
+    area  <span class="op">=</span> <span class="str">"ADS | Python Dev"</span>
+    local <span class="op">=</span> <span class="str">"São Paulo, SP 🇧🇷"</span>
+
+    skills <span class="op">=</span> [
+        <span class="str">"Python"</span>, <span class="str">"Flask"</span>, <span class="str">"Streamlit"</span>,
+        <span class="str">"MySQL"</span>, <span class="str">"HTML5"</span>, <span class="str">"CSS3"</span>,
+        <span class="str">"IA Generativa"</span>, <span class="str">"Git"</span>
+    ]
+
+    <span class="kw">def</span> <span class="fn">objetivo</span>(<span class="kw">self</span>):
+        <span class="kw">return</span> <span class="str">"Transformar dados em soluções"</span> <span class="op">🚀</span>
+</code></pre>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SOBRE ========== -->
+    <section class="section" id="sobre">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">01 — Sobre mim</span>
+                <h2 class="section-title">Quem sou eu?</h2>
+            </div>
+            <div class="sobre-grid">
+                <div class="sobre-text">
+                    <p>
+                        Profissional em <strong>transição de carreira</strong>, vindo de anos como Motorista Executivo onde desenvolvi
+                        disciplina, responsabilidade e visão de negócios atendendo executivos de alto nível.
+                    </p>
+                    <p>
+                        Sempre tive facilidade natural com tecnologia e HTML. Quando descobri o poder da
+                        <strong>Inteligência Artificial</strong>, mergulhei de cabeça na programação. Hoje estou no
+                        <strong>3º semestre de ADS na Faculdade Impacta Tecnologia</strong> e já tenho projetos
+                        reais publicados com Python, Flask e Streamlit.
+                    </p>
+                    <p>
+                        Acredito que a combinação de experiência no mundo real com skills técnicas em desenvolvimento
+                        é o que diferencia um bom desenvolvedor.
+                    </p>
+                    <div class="sobre-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">3</span>
+                            <span class="stat-label">Projetos publicados</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">3°</span>
+                            <span class="stat-label">Semestre ADS</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">2</span>
+                            <span class="stat-label">Certificações DIO</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="sobre-card">
+                    <div class="profile-card">
+                        <div class="profile-avatar">
+                            <i class="fas fa-user-astronaut"></i>
+                        </div>
+                        <h3>Bruno Martins</h3>
+                        <p class="profile-role">Python Developer in Training</p>
+                        <div class="profile-info">
+                            <div class="info-row">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>São Paulo, SP</span>
+                            </div>
+                            <div class="info-row">
+                                <i class="fas fa-graduation-cap"></i>
+                                <span>Impacta — ADS</span>
+                            </div>
+                            <div class="info-row">
+                                <i class="fas fa-code-branch"></i>
+                                <span>Open to work</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SKILLS ========== -->
+    <section class="section section-dark" id="skills">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">02 — Habilidades</span>
+                <h2 class="section-title">Stack Técnica</h2>
+            </div>
+            <div class="skills-grid">
+
+                <div class="skill-category">
+                    <h3 class="skill-cat-title"><i class="fas fa-server"></i> Backend</h3>
+                    <div class="skill-items">
+                        <div class="skill-pill">
+                            <i class="fab fa-python"></i> Python 3
+                        </div>
+                        <div class="skill-pill">
+                            <i class="fas fa-flask"></i> Flask
+                        </div>
+                        <div class="skill-pill">
+                            <i class="fas fa-chart-line"></i> Streamlit
+                        </div>
+                        <div class="skill-pill">
+                            <i class="fas fa-table"></i> Pandas
+                        </div>
+                        <div class="skill-pill">
+                            <i class="fas fa-chart-bar"></i> Plotly
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3 class="skill-cat-title"><i class="fas fa-database"></i> Banco de Dados</h3>
+                    <div class="skill-items">
+                        <div class="skill-pill">
+                            <i class="fas fa-database"></i> MySQL
+                        </div>
+                        <div class="skill-pill">
+                            <i class="fas fa-file-csv"></i> SQL
+                        </div>
+                        <div class="skill-pill">
+                            <i class="fas fa-cloud"></i> Aiven Cloud DB
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3 class="skill-cat-title"><i class="fas fa-paint-brush"></i> Frontend</h3>
+                    <div class="skill-items">
+                        <div class="skill-pill">
+                            <i class="fab fa-html5"></i> HTML5
+                        </div>
+                        <div class="skill-pill">
+                            <i class="fab fa-css3-alt"></i> CSS3
+                        </div>
+                        <div class="skill-pill">
+                            <i class="fab fa-bootstrap"></i> Bootstrap 5
+                        </div>
+                        <div class="skill-pill">
+                            <i class="fas fa-mobile-alt"></i> Responsive Design
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3 class="skill-cat-title"><i class="fas fa-robot"></i> IA & Ferramentas</h3>
+                    <div class="skill-items">
+                        <div class="skill-pill">
+                            <i class="fas fa-brain"></i> IA Generativa
+                        </div>
+                        <div class="skill-pill">
+                            <i class="fas fa-book-open"></i> NotebookLM
+                        </div>
+                        <div class="skill-pill">
+                            <i class="fab fa-git-alt"></i> Git & GitHub
+                        </div>
+                        <div class="skill-pill">
+                            <i class="fas fa-terminal"></i> CLI / Terminal
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== PROJETOS ========== -->
+    <section class="section" id="projetos">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">03 — Portfólio</span>
+                <h2 class="section-title">Projetos Reais</h2>
+                <p class="section-desc">Projetos desenvolvidos do zero — com lógica de negócio real, banco de dados e deploy.</p>
+            </div>
+
+            <div class="projects-grid">
+
+                <!-- PROJETO 1 -->
+                <div class="project-card featured">
+                    <div class="project-badge">⭐ Destaque</div>
+                    <div class="project-header">
+                        <div class="project-icon neon-blue">
+                            <i class="fas fa-industry"></i>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/brunocamposmartins5-max" target="_blank" class="project-link" aria-label="GitHub">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <h3 class="project-title">NEXUS ERP</h3>
+                    <p class="project-subtitle">Sistema de Gestão Industrial & Logística Química</p>
+                    <p class="project-desc">
+                        ERP completo para simular operações de uma multinacional química. Sistema de RBAC com 4 níveis de permissão
+                        (Vendedor, Fiscal, Logística, Gerente), módulo fiscal com cálculo dinâmico de ICMS/IPI,
+                        controle de estoque em tempo real e auditoria de frota.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">Flask</span>
+                        <span class="tech-tag">MySQL</span>
+                        <span class="tech-tag">HTML5</span>
+                        <span class="tech-tag">CSS3 Dark Neon</span>
+                        <span class="tech-tag">RBAC</span>
+                    </div>
+                    <div class="project-highlights">
+                        <div class="highlight-item">
+                            <i class="fas fa-check"></i> Hierarquia de permissões corporativas
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-check"></i> Baixa automatizada de estoque em real-time
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-check"></i> API de sincronização com sistemas externos
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PROJETO 2 -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <div class="project-icon neon-green">
+                            <i class="fas fa-chart-area"></i>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://dashboard-vendas-brunomartins.streamlit.app/" target="_blank" class="project-link live" aria-label="Demo live">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                            <a href="https://github.com/brunocamposmartins5-max/dashboard-vendas-python" target="_blank" class="project-link" aria-label="GitHub">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-live-badge">🟢 Live online</div>
+                    <h3 class="project-title">Dashboard CRM Cyberpunk</h3>
+                    <p class="project-subtitle">Dashboard de Vendas & Inteligência Comercial</p>
+                    <p class="project-desc">
+                        Dashboard interativo com tema Cyberpunk Neon (verde #00ffcc). KPIs em tempo real de faturamento,
+                        ticket médio e operações. Filtros dinâmicos por vendedor/produto e visão consolidada de CRM por cliente.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">Streamlit</span>
+                        <span class="tech-tag">Pandas</span>
+                        <span class="tech-tag">Plotly</span>
+                        <span class="tech-tag">CSS Custom</span>
+                    </div>
+                    <div class="project-highlights">
+                        <div class="highlight-item">
+                            <i class="fas fa-check"></i> Deploy gratuito no Streamlit Cloud
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-check"></i> KPIs dinâmicos com filtros interativos
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PROJETO 3 -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <div class="project-icon neon-purple">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/brunocamposmartins5-max/estudo-github-notebooklm" target="_blank" class="project-link" aria-label="GitHub">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <h3 class="project-title">Estudo com IA — NotebookLM</h3>
+                    <p class="project-subtitle">Engenharia de Prompts aplicada ao aprendizado</p>
+                    <p class="project-desc">
+                        Projeto de aprendizado documentando o uso do Google NotebookLM como "segundo cérebro" para estudar Git/GitHub.
+                        Inclui engenharia de prompts iterativa, curadoria de fontes e mini-guia gerado com IA.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">IA Generativa</span>
+                        <span class="tech-tag">NotebookLM</span>
+                        <span class="tech-tag">Prompt Engineering</span>
+                        <span class="tech-tag">GitHub</span>
+                    </div>
+                    <div class="project-highlights">
+                        <div class="highlight-item">
+                            <i class="fas fa-check"></i> Metodologia de prompt engineering documentada
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-check"></i> Uso prático de IA para autodidatismo
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FORMAÇÃO ========== -->
+    <section class="section section-dark" id="formacao">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">04 — Formação</span>
+                <h2 class="section-title">Educação & Certificações</h2>
+            </div>
+            <div class="timeline">
+
+                <div class="timeline-item">
+                    <div class="timeline-dot pulse"></div>
+                    <div class="timeline-card">
+                        <span class="timeline-period">2024 — Presente</span>
+                        <h3 class="timeline-title">Análise e Desenvolvimento de Software</h3>
+                        <p class="timeline-org"><i class="fas fa-university"></i> Faculdade Impacta Tecnologia — São Paulo, SP</p>
+                        <p class="timeline-desc">
+                            3° Semestre. Foco em desenvolvimento de sistemas, banco de dados, lógica de programação,
+                            engenharia de software e metodologias ágeis.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <span class="timeline-period">2024</span>
+                        <h3 class="timeline-title">IA Generativa com Microsoft Copilot</h3>
+                        <p class="timeline-org"><i class="fas fa-certificate"></i> DIO — Digital Innovation One</p>
+                        <p class="timeline-desc">
+                            Fundamentos de Inteligência Artificial Generativa, uso de modelos de linguagem (LLMs),
+                            Microsoft Copilot e aplicações práticas com IA.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <span class="timeline-period">2024</span>
+                        <h3 class="timeline-title">Fundamentos de IA Generativa</h3>
+                        <p class="timeline-org"><i class="fas fa-certificate"></i> DIO — Digital Innovation One</p>
+                        <p class="timeline-desc">
+                            Conceitos fundamentais de IA Generativa: modelos generativos, engenharia de prompts,
+                            casos de uso e ética no uso de IA.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CONTATO ========== -->
+    <section class="section" id="contato">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">05 — Contato</span>
+                <h2 class="section-title">Vamos conversar?</h2>
+                <p class="section-desc">Estou aberto a oportunidades de estágio, trabalho remoto e freelas. Entre em contato!</p>
+            </div>
+            <div class="contact-grid">
+                <a href="mailto:bruno.5.5@hotmail.com" class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3>E-mail</h3>
+                    <p>bruno.5.5@hotmail.com</p>
+                </a>
+                <a href="https://www.linkedin.com/in/bruno-campos-martins-9325b9381" target="_blank" class="contact-card">
+                    <div class="contact-icon linkedin">
+                        <i class="fab fa-linkedin-in"></i>
+                    </div>
+                    <h3>LinkedIn</h3>
+                    <p>bruno-campos-martins</p>
+                </a>
+                <a href="https://github.com/brunocamposmartins5-max" target="_blank" class="contact-card">
+                    <div class="contact-icon github">
+                        <i class="fab fa-github"></i>
+                    </div>
+                    <h3>GitHub</h3>
+                    <p>brunocamposmartins5-max</p>
+                </a>
+                <a href="https://wa.me/5511984184646" target="_blank" class="contact-card">
+                    <div class="contact-icon whatsapp">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+                    <h3>WhatsApp</h3>
+                    <p>(11) 98418-4646</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container">
+            <p>
+                Desenvolvido por <strong>Bruno Campos Martins</strong> —
+                <span class="footer-tech">Python + HTML + CSS + ☕</span>
+            </p>
+            <p class="footer-sub">
+                <a href="https://github.com/brunocamposmartins5-max" target="_blank">
+                    <i class="fab fa-github"></i> Ver código no GitHub
+                </a>
+            </p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
